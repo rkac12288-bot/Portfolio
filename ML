@@ -1,0 +1,35 @@
+Machine Learning Exercises
+
+A collection of Jupyter notebooks covering exploratory data analysis, statistical inference, and supervised machine learning — spanning classification, regression, and end-to-end ML workflow practice.
+
+Contents
+Notebook	Topic	Task Type	Models / Techniques
+Guide_for_ML.ipynb	Titanic survival prediction — full data science framework	Classification	Logistic Regression, Decision Tree, Random Forest, KNN, SVC, Naive Bayes, AdaBoost, Gradient Boosting, XGBoost, Voting Classifier
+Air_Traffic_Data_Analysis.ipynb	Air traffic inferential statistics & regression	Regression / Hypothesis Testing	Linear Regression, t-tests, correlation analysis
+Breast_Cancer_Prediction.ipynb	Breast cancer diagnosis (malignant vs. benign)	Classification	Logistic Regression, Random Forest, KNN, SVC
+Different_models_Predictions.ipynb	Bank customer churn prediction	Classification	Logistic Regression, Random Forest, KNN, SVC
+Heart_Disease.ipynb	Heart disease prediction exercises	Classification	Logistic Regression, SVC, XGBoost
+Mini_Project_Heart_disease.ipynb	Heart disease diagnosis mini-project	Classification	Logistic Regression
+Diabetic_Prediction.ipynb	Diabetes prediction	Classification	Logistic Regression
+Model_Regression_logistic.ipynb	Diabetes prediction (logistic regression focus)	Classification	Logistic Regression
+Common Workflow
+
+Most notebooks follow a consistent applied ML pipeline:
+
+Problem definition — state the prediction goal and target variable
+Data loading & exploration — shape, dtypes, summary statistics, missing values
+Exploratory Data Analysis (EDA) — distributions, correlations, target balance
+Preprocessing — encoding categoricals, feature scaling/standardization, imputation
+Train/test split — stratified splitting for classification tasks
+Model training — one or more algorithms fit and compared
+Evaluation — accuracy, precision, recall, F1-score, confusion matrix, and (where relevant) ROC/AUC
+Tools & Libraries
+Data handling: pandas, numpy
+Visualization: matplotlib, seaborn
+Statistics: scipy.stats
+Machine Learning: scikit-learn, xgboost
+Notes
+Some notebooks load data via Google Colab's Drive mount (google.colab.drive); paths will need adjustment to run locally.
+Several notebooks (Diabetic_Prediction.ipynb and Model_Regression_logistic.ipynb, Heart_Disease.ipynb and Mini_Project_Heart_disease.ipynb) cover overlapping problems at different stages of iteration — useful for comparing approaches to the same dataset.
+Guide_for_ML.ipynb is the most comprehensive reference, walking through a full data science framework (problem definition → data prep → modeling → ensembling → tuning).
+Content
